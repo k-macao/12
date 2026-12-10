@@ -6,7 +6,7 @@ window.__BOARD_DATA__ = {
     "copied_from": "https://etf-fund-flow-board.app.workbuddy.host/",
     "source_label": "本地快照 source_2026-11-03.md",
     "quote_status": "eastmoney",
-    "generated_at": "2026-12-10T06:39:48+08:00",
+    "generated_at": "2026-12-11T02:48:37+08:00",
     "trade_date": "2026-11-03",
     "intraday_updated_at": "11:49:00",
     "schedule": "每天 11:30 / 15:30（北京时间）",
@@ -34,219 +34,219 @@ window.__BOARD_DATA__ = {
   "intraday": {
     "date": "2026-11-03",
     "updated_at": "11:49:00",
-    "total_turnover_yi": 705.9,
+    "total_turnover_yi": 755.5,
     "rows": [
-      {
-        "code": "588080",
-        "name": "科创50ETF易方达",
-        "turnover_yi": 109.59,
-        "share_pct": 15.5,
-        "change_pct": 0.79
-      },
       {
         "code": "588000",
         "name": "科创50ETF华夏",
-        "turnover_yi": 90.85,
-        "share_pct": 12.9,
-        "change_pct": 1.04
+        "turnover_yi": 142.57,
+        "share_pct": 18.9,
+        "change_pct": 0.48
       },
       {
         "code": "159915",
         "name": "创业板ETF易方达",
-        "turnover_yi": 82.72,
-        "share_pct": 11.7,
-        "change_pct": -1.28
-      },
-      {
-        "code": "159338",
-        "name": "中证A500ETF国泰",
-        "turnover_yi": 53.71,
-        "share_pct": 7.6,
-        "change_pct": -0.58
-      },
-      {
-        "code": "512100",
-        "name": "中证1000ETF南方",
-        "turnover_yi": 53.26,
-        "share_pct": 7.5,
-        "change_pct": -0.95
-      },
-      {
-        "code": "159352",
-        "name": "A500ETF南方",
-        "turnover_yi": 52.26,
-        "share_pct": 7.4,
-        "change_pct": -0.55
+        "turnover_yi": 114.82,
+        "share_pct": 15.2,
+        "change_pct": 1.51
       },
       {
         "code": "563360",
         "name": "A500ETF华泰柏瑞",
-        "turnover_yi": 48.88,
-        "share_pct": 6.9,
-        "change_pct": -0.64
+        "turnover_yi": 55.71,
+        "share_pct": 7.4,
+        "change_pct": 0.92
       },
       {
-        "code": "159952",
-        "name": "创业板ETF广发",
-        "turnover_yi": 37.67,
-        "share_pct": 5.3,
-        "change_pct": -1.33
+        "code": "159338",
+        "name": "中证A500ETF国泰",
+        "turnover_yi": 52.78,
+        "share_pct": 7.0,
+        "change_pct": 0.68
+      },
+      {
+        "code": "512100",
+        "name": "中证1000ETF南方",
+        "turnover_yi": 51.49,
+        "share_pct": 6.8,
+        "change_pct": 1.08
+      },
+      {
+        "code": "159352",
+        "name": "A500ETF南方",
+        "turnover_yi": 49.89,
+        "share_pct": 6.6,
+        "change_pct": 0.74
+      },
+      {
+        "code": "588080",
+        "name": "科创50ETF易方达",
+        "turnover_yi": 48.9,
+        "share_pct": 6.5,
+        "change_pct": 0.92
       },
       {
         "code": "510500",
         "name": "中证500ETF南方",
-        "turnover_yi": 31.75,
-        "share_pct": 4.5,
-        "change_pct": -0.41
+        "turnover_yi": 39.73,
+        "share_pct": 5.3,
+        "change_pct": 1.04
       },
       {
         "code": "159361",
         "name": "A500ETF易方达",
-        "turnover_yi": 30.67,
-        "share_pct": 4.3,
-        "change_pct": -0.47
+        "turnover_yi": 34.24,
+        "share_pct": 4.5,
+        "change_pct": 0.57
       },
       {
         "code": "510300",
         "name": "沪深300ETF华泰柏瑞",
-        "turnover_yi": 21.02,
-        "share_pct": 3.0,
-        "change_pct": -0.46
-      },
-      {
-        "code": "159845",
-        "name": "中证1000ETF华夏",
-        "turnover_yi": 20.7,
-        "share_pct": 2.9,
-        "change_pct": -1.16
+        "turnover_yi": 34.04,
+        "share_pct": 4.5,
+        "change_pct": 0.59
       },
       {
         "code": "159949",
         "name": "创业板50ETF华安",
-        "turnover_yi": 15.71,
-        "share_pct": 2.2,
-        "change_pct": -1.26
+        "turnover_yi": 21.95,
+        "share_pct": 2.9,
+        "change_pct": 1.27
       },
       {
         "code": "560010",
         "name": "中证1000ETF广发",
-        "turnover_yi": 14.06,
-        "share_pct": 2.0,
-        "change_pct": -1.28
+        "turnover_yi": 19.46,
+        "share_pct": 2.6,
+        "change_pct": 1.45
+      },
+      {
+        "code": "159845",
+        "name": "中证1000ETF华夏",
+        "turnover_yi": 17.61,
+        "share_pct": 2.3,
+        "change_pct": 1.33
       },
       {
         "code": "510050",
         "name": "上证50ETF华夏",
-        "turnover_yi": 13.01,
-        "share_pct": 1.8,
-        "change_pct": 0.14
-      },
-      {
-        "code": "512050",
-        "name": "A500ETF华夏",
-        "turnover_yi": 9.54,
-        "share_pct": 1.4,
-        "change_pct": -0.39
-      },
-      {
-        "code": "159633",
-        "name": "中证1000ETF易方达",
-        "turnover_yi": 7.4,
-        "share_pct": 1.0,
-        "change_pct": -1.21
-      },
-      {
-        "code": "510310",
-        "name": "沪深300ETF易方达",
-        "turnover_yi": 4.97,
-        "share_pct": 0.7,
-        "change_pct": -0.53
-      },
-      {
-        "code": "159919",
-        "name": "沪深300ETF嘉实",
-        "turnover_yi": 4.56,
-        "share_pct": 0.6,
-        "change_pct": -0.52
-      },
-      {
-        "code": "510210",
-        "name": "上证指数ETF富国",
-        "turnover_yi": 3.57,
-        "share_pct": 0.5,
-        "change_pct": -0.32
-      }
-    ],
-    "cases": [
-      {
-        "code": "588080",
-        "name": "科创50ETF易方达",
-        "turnover_yi": 109.59,
-        "share_pct": 15.5,
-        "change_pct": 0.79
-      },
-      {
-        "code": "588000",
-        "name": "科创50ETF华夏",
-        "turnover_yi": 90.85,
-        "share_pct": 12.9,
-        "change_pct": 1.04
-      },
-      {
-        "code": "159915",
-        "name": "创业板ETF易方达",
-        "turnover_yi": 82.72,
-        "share_pct": 11.7,
-        "change_pct": -1.28
-      },
-      {
-        "code": "159338",
-        "name": "中证A500ETF国泰",
-        "turnover_yi": 53.71,
-        "share_pct": 7.6,
-        "change_pct": -0.58
-      },
-      {
-        "code": "512100",
-        "name": "中证1000ETF南方",
-        "turnover_yi": 53.26,
-        "share_pct": 7.5,
-        "change_pct": -0.95
-      },
-      {
-        "code": "159352",
-        "name": "A500ETF南方",
-        "turnover_yi": 52.26,
-        "share_pct": 7.4,
-        "change_pct": -0.55
-      },
-      {
-        "code": "563360",
-        "name": "A500ETF华泰柏瑞",
-        "turnover_yi": 48.88,
-        "share_pct": 6.9,
-        "change_pct": -0.64
+        "turnover_yi": 17.49,
+        "share_pct": 2.3,
+        "change_pct": 0.03
       },
       {
         "code": "159952",
         "name": "创业板ETF广发",
-        "turnover_yi": 37.67,
-        "share_pct": 5.3,
-        "change_pct": -1.33
+        "turnover_yi": 16.41,
+        "share_pct": 2.2,
+        "change_pct": 1.49
+      },
+      {
+        "code": "512050",
+        "name": "A500ETF华夏",
+        "turnover_yi": 10.11,
+        "share_pct": 1.3,
+        "change_pct": 0.68
+      },
+      {
+        "code": "159633",
+        "name": "中证1000ETF易方达",
+        "turnover_yi": 9.18,
+        "share_pct": 1.2,
+        "change_pct": 1.37
+      },
+      {
+        "code": "510310",
+        "name": "沪深300ETF易方达",
+        "turnover_yi": 8.14,
+        "share_pct": 1.1,
+        "change_pct": 0.63
+      },
+      {
+        "code": "159919",
+        "name": "沪深300ETF嘉实",
+        "turnover_yi": 6.27,
+        "share_pct": 0.8,
+        "change_pct": 0.71
+      },
+      {
+        "code": "510210",
+        "name": "上证指数ETF富国",
+        "turnover_yi": 4.72,
+        "share_pct": 0.6,
+        "change_pct": 0.42
+      }
+    ],
+    "cases": [
+      {
+        "code": "588000",
+        "name": "科创50ETF华夏",
+        "turnover_yi": 142.57,
+        "share_pct": 18.9,
+        "change_pct": 0.48
+      },
+      {
+        "code": "159915",
+        "name": "创业板ETF易方达",
+        "turnover_yi": 114.82,
+        "share_pct": 15.2,
+        "change_pct": 1.51
+      },
+      {
+        "code": "563360",
+        "name": "A500ETF华泰柏瑞",
+        "turnover_yi": 55.71,
+        "share_pct": 7.4,
+        "change_pct": 0.92
+      },
+      {
+        "code": "159338",
+        "name": "中证A500ETF国泰",
+        "turnover_yi": 52.78,
+        "share_pct": 7.0,
+        "change_pct": 0.68
+      },
+      {
+        "code": "512100",
+        "name": "中证1000ETF南方",
+        "turnover_yi": 51.49,
+        "share_pct": 6.8,
+        "change_pct": 1.08
+      },
+      {
+        "code": "159352",
+        "name": "A500ETF南方",
+        "turnover_yi": 49.89,
+        "share_pct": 6.6,
+        "change_pct": 0.74
+      },
+      {
+        "code": "588080",
+        "name": "科创50ETF易方达",
+        "turnover_yi": 48.9,
+        "share_pct": 6.5,
+        "change_pct": 0.92
       },
       {
         "code": "510500",
         "name": "中证500ETF南方",
-        "turnover_yi": 31.75,
-        "share_pct": 4.5,
-        "change_pct": -0.41
+        "turnover_yi": 39.73,
+        "share_pct": 5.3,
+        "change_pct": 1.04
       },
       {
         "code": "159361",
         "name": "A500ETF易方达",
-        "turnover_yi": 30.67,
-        "share_pct": 4.3,
-        "change_pct": -0.47
+        "turnover_yi": 34.24,
+        "share_pct": 4.5,
+        "change_pct": 0.57
+      },
+      {
+        "code": "510300",
+        "name": "沪深300ETF华泰柏瑞",
+        "turnover_yi": 34.04,
+        "share_pct": 4.5,
+        "change_pct": 0.59
       }
     ],
     "note": "单只ETF当日表现（按成交额降序，条形背景按成交额相对最大值比例）"
